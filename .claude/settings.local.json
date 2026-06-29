@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -f index.html style.css app.js)",
+      "Bash(mkdir -p server/models server/routes server/uploads client/public client/src/components)",
+      "Bash(cp theme.png client/public/theme.png)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(timeout 12 node index.js)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(curl -s -o /dev/null -w \"backend  /api/health  -> HTTP %{http_code}\\\\n\" http://localhost:5000/api/health)",
+      "Bash(curl -s -o /dev/null -w \"frontend localhost:5173 -> HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"  http://localhost:5173/api/artworks -> HTTP %{http_code}\\\\n\" \"http://localhost:5173/api/artworks?type=all\")",
+      "Bash(curl -s \"http://localhost:5173/api/artworks?type=all\")",
+      "Bash(node -e \"process.stdout.write\\(''\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5000/api/health)",
+      "Bash(ls client/package-lock.json)",
+      "Bash(ls server/package-lock.json)",
+      "Bash(ls -d .github)",
+      "Bash(ls .gitignore client/.gitignore server/.gitignore)",
+      "Bash(VITE_BASE=/portfolio_app/ VITE_API_BASE=https://swapix-api.onrender.com npm run build)",
+      "Bash(MSYS_NO_PATHCONV=1 VITE_BASE=/portfolio_app/ VITE_API_BASE=https://swapix-api.onrender.com npm run build)",
+      "Bash(curl -s -o /dev/null -w \"client 5173: %{http_code}\\\\n\" http://localhost:5173)",
+      "Bash(curl -s -o /dev/null -w \"server 5000: %{http_code}\\\\n\" http://localhost:5000/api/health)"
+    ]
+  }
+}
